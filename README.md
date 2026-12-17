@@ -1,4 +1,4 @@
-### Hi! I'm hamid hude
+### Hi! I'm Hamid Hude
 
 💡 **Interests:** AI/ML and Cybersecurity<br>
 🎓 **Currently Learning:** Computer Science at IMC Krems<br>
